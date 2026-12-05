@@ -4,8 +4,14 @@
 ## Multilevel Queue and Real-Time CPU Scheduling
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Environment](https://img.shields.io/badge/Environment-GitHub%20Codespaces-181717?logo=github&logoColor=white)
 ![Course](https://img.shields.io/badge/Course-BCA151%20Operating%20Systems%20Lab-8B0000)
+![Programs](https://img.shields.io/badge/Programs-3-blue)
+![Topic](https://img.shields.io/badge/Topic-CPU%20Scheduling-orange)
 ![Algorithms](https://img.shields.io/badge/Algorithms-MLQ%20%7C%20RMS%20%7C%20EDF-blue)
+![Scheduling](https://img.shields.io/badge/Scheduling-Preemptive-8A2BE2)
+![Time Step](https://img.shields.io/badge/Time%20Step-1%20ms-informational)
+![CPU Utilization](https://img.shields.io/badge/CPU%20Utilization-65%25-informational)
 ![Deadline Misses](https://img.shields.io/badge/Deadline%20Misses-0-brightgreen)
 ![Dependencies](https://img.shields.io/badge/Dependencies-None-lightgrey)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
@@ -20,7 +26,7 @@ College of Computer Studies, Department of Computer Applications
 ## Student Information
 - **Name:** Miche Louie B. Acompañado
 - **Course and Section:** BCA151 - B186.1
-- **Instructor:**  Maria Fe Bahinting
+- **Instructor:** Maria Fe Bahinting
 - **Date Submitted:** November 14, 2026
 
 ## Table of Contents
